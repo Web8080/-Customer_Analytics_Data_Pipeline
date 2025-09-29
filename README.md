@@ -161,7 +161,7 @@ flowchart TD
 
 ---
 
-## 4️⃣ Next Actions for You
+## 4️⃣ Next Actions 
 
 The next steps in my project focus on implementing a **hybrid data ingestion strategy** that efficiently integrates both batch transactional data and real-time clickstream data into Snowflake.
 
