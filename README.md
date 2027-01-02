@@ -6,6 +6,11 @@ This project demonstrates a complete end-to-end customer analytics data pipeline
 
 ## 1️⃣ GitHub Project Structure
 
+![Customer_Analytics_Data_Pipeline diagram diagram](docs/diagrams/readme-1-diagram.png)
+
+<details>
+<summary>Diagram source</summary>
+
 ```
 Pipeline/
 │
@@ -34,6 +39,8 @@ Pipeline/
 └── docs/                         # ERD & pipeline diagrams (png/drawio)
 ```
 
+</details>
+
 ---
 
 ## 2️⃣ Markdown Documentation (README.md)
@@ -51,6 +58,11 @@ The pipeline is designed with a **conceptual star schema** to model customer, pr
 ---
 
 #### **Entity-Relationship Diagram (ERD)**
+
+![Customer_Analytics_Data_Pipeline data model diagram](docs/diagrams/readme-2-data-model.png)
+
+<details>
+<summary>Diagram source</summary>
 
 ```mermaid
 erDiagram
@@ -88,9 +100,16 @@ erDiagram
     }
 ```
 
+</details>
+
 ---
 
 #### **Data Pipeline Flow (Hybrid Ingestion + Transformation + Dashboard)**
+
+![Customer_Analytics_Data_Pipeline architecture diagram](docs/diagrams/readme-3-architecture.png)
+
+<details>
+<summary>Diagram source</summary>
 
 ```mermaid
 flowchart TD
@@ -104,6 +123,8 @@ flowchart TD
     H --> I[Streamlit Dashboard]
     H --> J[SQL Reports / Notebooks]
 ```
+
+</details>
 
 ---
 

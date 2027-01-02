@@ -1,0 +1,10 @@
+flowchart TD
+    A[Web/Mobile Clickstream] -->|Streaming| B[Kafka / Kinesis]
+    B --> C[Cloud Storage / Snowflake Streaming Table]
+    D[Batch Data: ERP / CRM / CSV] -->|ETL| E[Cloud Storage Staging]
+    C --> F[Snowflake: Raw Layer]
+    E --> F
+    F --> G[dbt Models: Transformation Layer]
+    G --> H[Analytics Views]
+    H --> I[Streamlit Dashboard]
+    H --> J[SQL Reports / Notebooks]

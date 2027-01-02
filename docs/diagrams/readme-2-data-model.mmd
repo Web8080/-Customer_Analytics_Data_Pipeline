@@ -1,0 +1,33 @@
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : places
+    ORDERS ||--|{ ORDER_ITEMS : contains
+    PRODUCTS ||--o{ ORDER_ITEMS : included_in
+    PRODUCTS }|..|{ CATEGORIES : belongs_to
+    CUSTOMERS {
+        string CUSTOMER_ID
+        string NAME
+        string EMAIL
+    }
+    ORDERS {
+        string ORDER_ID
+        string CUSTOMER_ID
+        datetime ORDER_DATE
+        float ORDER_AMOUNT
+    }
+    ORDER_ITEMS {
+        string ORDER_ITEM_ID
+        string ORDER_ID
+        string PRODUCT_ID
+        int QUANTITY
+        float PRICE
+    }
+    PRODUCTS {
+        string PRODUCT_ID
+        string NAME
+        string CATEGORY_ID
+        float PRICE
+    }
+    CATEGORIES {
+        string CATEGORY_ID
+        string CATEGORY_NAME
+    }
